@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "required": [
+    "decision",
+    "risk_score",
+    "findings"
+  ],
+  "properties": {
+    "decision": {
+      "enum": [
+        "DONE",
+        "FIXED & DONE",
+        "NEEDS HUMAN REVIEW",
+        "REJECTED"
+      ]
+    }
+  }
+}

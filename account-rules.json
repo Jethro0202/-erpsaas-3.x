@@ -1,0 +1,15 @@
+{
+  "software": [
+    "adobe",
+    "microsoft",
+    "google workspace"
+  ],
+  "rent": [
+    "rent",
+    "lease"
+  ],
+  "sales": [
+    "client payment",
+    "sales revenue"
+  ]
+}

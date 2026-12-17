@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "id": 1,
+      "name": "Analyzer"
+    },
+    {
+      "id": 2,
+      "name": "Accounting Processor"
+    },
+    {
+      "id": 3,
+      "name": "Auditor/Risk Expert",
+      "final_decision": true
+    }
+  ],
+  "human_approval_before_posting": true,
+  "core_ai": {
+    "name": "Milo",
+    "role": "Core AI and orchestrator of the 3 agents"
+  }
+}

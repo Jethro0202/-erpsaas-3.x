@@ -1,0 +1,2 @@
+# Core service is stdlib-only. Production OCR options (pin versions):
+# pytesseract, Pillow, pdfplumber

@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": [
+    "lines"
+  ],
+  "properties": {
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "account",
+          "debit",
+          "credit"
+        ]
+      }
+    }
+  }
+}

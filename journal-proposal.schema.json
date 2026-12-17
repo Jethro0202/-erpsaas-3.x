@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bookkeeper Pro Journal Proposal",
+  "type": "object",
+  "required": [
+    "organization_id",
+    "entry_date",
+    "currency",
+    "lines",
+    "total_debit",
+    "total_credit",
+    "approval_required"
+  ],
+  "properties": {
+    "organization_id": {
+      "type": "string"
+    },
+    "entry_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "source_document_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "account_id",
+          "debit",
+          "credit"
+        ],
+        "properties": {
+          "account_id": {
+            "type": "string"
+          },
+          "debit": {
+            "type": "string",
+            "pattern": "^\\d+(\\.\\d+)?$"
+          },
+          "credit": {
+            "type": "string",
+            "pattern": "^\\d+(\\.\\d+)?$"
+          },
+          "memo": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "total_debit": {
+      "type": "string"
+    },
+    "total_credit": {
+      "type": "string"
+    },
+    "balanced": {
+      "type": "boolean"
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval_required": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+services:
+  accounting-ai:
+    build: ./services/accounting-ai
+    environment:
+      ACCOUNTING_AI_TOKEN: ${ACCOUNTING_AI_TOKEN:?set a long random token}
+    ports: ["127.0.0.1:8001:8001"]   # localhost only; Laravel calls it internally
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]

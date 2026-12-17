@@ -1,0 +1,15 @@
+{
+  "rules": [
+    "duplicate_document",
+    "amount_missing",
+    "date_missing",
+    "tax_mismatch",
+    "unbalanced_journal",
+    "account_not_in_coa",
+    "personal_vs_business",
+    "cutoff_period",
+    "currency_mismatch",
+    "high_amount_review"
+  ],
+  "high_amount_threshold": 10000
+}

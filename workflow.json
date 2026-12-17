@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "upload",
+    "ocr",
+    "classify",
+    "audit",
+    "journal_draft",
+    "human_approval",
+    "laravel_posting",
+    "reports_reconciliation"
+  ]
+}

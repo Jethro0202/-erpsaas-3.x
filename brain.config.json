@@ -1,0 +1,6 @@
+{
+  "chunk_chars": 1200,
+  "max_memory_mb": 3,
+  "human_approval_before_posting": true,
+  "tenant_isolation": true
+}

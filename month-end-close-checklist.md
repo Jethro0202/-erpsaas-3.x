@@ -1,0 +1,28 @@
+# Month-End Close Checklist
+
+- [ ] Confirm all bank accounts and statements received.
+- [ ] Reconcile bank and credit card accounts.
+- [ ] Review cash and petty cash.
+- [ ] Reconcile AR control account and aging.
+- [ ] Review overdue and disputed receivables.
+- [ ] Reconcile AP control account and supplier statements.
+- [ ] Review unrecorded supplier invoices.
+- [ ] Review customer advances and supplier prepayments.
+- [ ] Reconcile inventory quantities and values.
+- [ ] Review inventory write-offs and obsolescence.
+- [ ] Update fixed asset additions and disposals.
+- [ ] Calculate approved depreciation.
+- [ ] Reconcile payroll and payroll liabilities.
+- [ ] Review taxes and statutory liabilities.
+- [ ] Review accruals and prepayments.
+- [ ] Review loan balances and interest.
+- [ ] Review foreign currency remeasurement where applicable.
+- [ ] Review unusual and manual journal entries.
+- [ ] Review suspense and clearing accounts.
+- [ ] Prepare adjusting journals.
+- [ ] Generate adjusted trial balance.
+- [ ] Generate financial statements.
+- [ ] Investigate balance sheet movements.
+- [ ] Review budget versus actual.
+- [ ] Obtain management approval.
+- [ ] Lock period and preserve close evidence.

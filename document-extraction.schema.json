@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bookkeeper Pro Document Extraction",
+  "type": "object",
+  "required": [
+    "document_id",
+    "document_type",
+    "fields",
+    "warnings",
+    "requires_human_review"
+  ],
+  "properties": {
+    "document_id": {
+      "type": "string"
+    },
+    "document_type": {
+      "type": "string"
+    },
+    "readability": {
+      "enum": [
+        "readable",
+        "partially_readable",
+        "unreadable"
+      ]
+    },
+    "completeness": {
+      "enum": [
+        "complete",
+        "possibly_incomplete",
+        "incomplete"
+      ]
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/extractedField"
+      }
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requires_human_review": {
+      "type": "boolean"
+    }
+  },
+  "$defs": {
+    "extractedField": {
+      "type": "object",
+      "properties": {
+        "raw_value": {},
+        "normalized_value": {},
+        "currency": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "source_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_text": {
+          "type": "string"
+        },
+        "reviewed_value": {},
+        "reviewer_id": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

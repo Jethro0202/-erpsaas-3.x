@@ -1,0 +1,27 @@
+# Document Review Checklist
+
+- [ ] Correct organization.
+- [ ] Correct document type.
+- [ ] Original file retained.
+- [ ] File is readable.
+- [ ] All pages present.
+- [ ] Vendor/customer identified.
+- [ ] Document number identified.
+- [ ] Date and due date distinguished.
+- [ ] Currency identified.
+- [ ] Line items extracted.
+- [ ] Subtotal extracted.
+- [ ] Discounts and charges extracted.
+- [ ] Taxes extracted separately.
+- [ ] Total extracted.
+- [ ] Amount paid and balance due distinguished.
+- [ ] Arithmetic checked.
+- [ ] Duplicate search performed.
+- [ ] Related transaction/invoice search performed.
+- [ ] Business purpose supported.
+- [ ] Accounting category proposed.
+- [ ] Tax treatment reviewed under jurisdiction pack.
+- [ ] Journal proposal balanced.
+- [ ] Confidence and warnings reviewed.
+- [ ] Approval obtained where required.
+- [ ] Reviewer and timestamp retained.
